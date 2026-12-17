@@ -10,27 +10,6 @@
 
 <p align="center"><b>Hardware & software developer.</b> I build systems from firmware and custom electronics to cloud apps and AI.</p>
 
-<div align="center">
-
-| | | |
-|:--|:--|:--|
-| `03.2026 →` | **[Tendo](https://github.com/WattPulse)** | Co-founder & Technical Lead · tendon stimulation band + iOS app |
-| `09.2025 →` | **Leworx** | B2B · full stack, embedded & AI for clients |
-| `08.2024 – 07.2025` | **Nokia** | Embedded Software Engineer · C++, embedded Linux |
-| `→ 01.2027` | **Wrocław Tech** | B.Eng. automation & control → M.Sc. |
-
-</div>
-
-## 🛠️ Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,ts,java,swift,kotlin&theme=light" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,postgres,docker,linux&theme=light" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,githubactions,gitlab,jenkins,cmake&theme=light" />
-</p>
-
-<p align="center"><sub><b>embedded</b> Embedded Linux · Zephyr · FreeRTOS · nRF52 · BLE · ESP32 &nbsp;·&nbsp; <b>hardware</b> Autodesk Fusion · 3D printing · SMD prototyping &nbsp;·&nbsp; <b>AI</b> RAG · embeddings · OpenBot · Claude API</sub></p>
-
 ## 🚀 Selected work
 
 <table>
@@ -99,3 +78,14 @@
 </p>
 
 <p align="center"><sub>Most of my work lives in private and organisation repos (<a href="https://github.com/WattPulse">@WattPulse</a>, <a href="https://github.com/EUCWroc">@EUCWroc</a>). Happy to walk you through it.</sub></p>
+
+## 🛠️ Stack
+
+<table>
+<tr><td><sub><b>EMBEDDED</b></sub></td><td><img src="https://img.shields.io/badge/C%20/%20C++-e8eaed?style=flat-square&logo=cplusplus&logoColor=111214" alt="C / C++"/> <img src="https://img.shields.io/badge/Embedded%20Linux-e8eaed?style=flat-square&logo=linux&logoColor=111214" alt="Embedded Linux"/> <img src="https://img.shields.io/badge/Zephyr-e8eaed?style=flat-square&logo=zephyrproject&logoColor=111214" alt="Zephyr"/> <img src="https://img.shields.io/badge/FreeRTOS-e8eaed?style=flat-square" alt="FreeRTOS"/> <img src="https://img.shields.io/badge/nRF52-e8eaed?style=flat-square&logo=nordicsemiconductor&logoColor=111214" alt="nRF52"/> <img src="https://img.shields.io/badge/ESP32-e8eaed?style=flat-square&logo=espressif&logoColor=111214" alt="ESP32"/> <img src="https://img.shields.io/badge/BLE-e8eaed?style=flat-square&logo=bluetooth&logoColor=111214" alt="BLE"/> <img src="https://img.shields.io/badge/CMake-e8eaed?style=flat-square&logo=cmake&logoColor=111214" alt="CMake"/></td></tr>
+<tr><td><sub><b>HARDWARE</b></sub></td><td><img src="https://img.shields.io/badge/Autodesk%20Fusion-e8eaed?style=flat-square&logo=autodesk&logoColor=111214" alt="Autodesk Fusion"/> <img src="https://img.shields.io/badge/3D%20printing-e8eaed?style=flat-square&logo=bambulab&logoColor=111214" alt="3D printing"/> <img src="https://img.shields.io/badge/SMD%20prototyping-e8eaed?style=flat-square" alt="SMD prototyping"/></td></tr>
+<tr><td><sub><b>LANGUAGES</b></sub></td><td><img src="https://img.shields.io/badge/Python-e8eaed?style=flat-square&logo=python&logoColor=111214" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-e8eaed?style=flat-square&logo=typescript&logoColor=111214" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-e8eaed?style=flat-square&logo=javascript&logoColor=111214" alt="JavaScript"/> <img src="https://img.shields.io/badge/Java-e8eaed?style=flat-square&logo=openjdk&logoColor=111214" alt="Java"/> <img src="https://img.shields.io/badge/Swift-e8eaed?style=flat-square&logo=swift&logoColor=111214" alt="Swift"/> <img src="https://img.shields.io/badge/Kotlin-e8eaed?style=flat-square&logo=kotlin&logoColor=111214" alt="Kotlin"/> <img src="https://img.shields.io/badge/SQL-e8eaed?style=flat-square&logo=postgresql&logoColor=111214" alt="SQL"/></td></tr>
+<tr><td><sub><b>WEB</b></sub></td><td><img src="https://img.shields.io/badge/React-e8eaed?style=flat-square&logo=react&logoColor=111214" alt="React"/> <img src="https://img.shields.io/badge/Next.js-e8eaed?style=flat-square&logo=nextdotjs&logoColor=111214" alt="Next.js"/> <img src="https://img.shields.io/badge/React%20Native-e8eaed?style=flat-square&logo=react&logoColor=111214" alt="React Native"/> <img src="https://img.shields.io/badge/FastAPI-e8eaed?style=flat-square&logo=fastapi&logoColor=111214" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-e8eaed?style=flat-square&logo=postgresql&logoColor=111214" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Mapbox-e8eaed?style=flat-square&logo=mapbox&logoColor=111214" alt="Mapbox"/> <img src="https://img.shields.io/badge/Stripe-e8eaed?style=flat-square&logo=stripe&logoColor=111214" alt="Stripe"/></td></tr>
+<tr><td><sub><b>DEVOPS & CLOUD</b></sub></td><td><img src="https://img.shields.io/badge/Docker-e8eaed?style=flat-square&logo=docker&logoColor=111214" alt="Docker"/> <img src="https://img.shields.io/badge/AWS-e8eaed?style=flat-square" alt="AWS"/> <img src="https://img.shields.io/badge/Google%20Cloud-e8eaed?style=flat-square&logo=googlecloud&logoColor=111214" alt="Google Cloud"/> <img src="https://img.shields.io/badge/Cloudflare-e8eaed?style=flat-square&logo=cloudflare&logoColor=111214" alt="Cloudflare"/> <img src="https://img.shields.io/badge/GitHub%20Actions-e8eaed?style=flat-square&logo=githubactions&logoColor=111214" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/GitLab%20CI-e8eaed?style=flat-square&logo=gitlab&logoColor=111214" alt="GitLab CI"/> <img src="https://img.shields.io/badge/Jenkins-e8eaed?style=flat-square&logo=jenkins&logoColor=111214" alt="Jenkins"/> <img src="https://img.shields.io/badge/Proxmox-e8eaed?style=flat-square&logo=proxmox&logoColor=111214" alt="Proxmox"/></td></tr>
+<tr><td><sub><b>AI</b></sub></td><td><img src="https://img.shields.io/badge/RAG-e8eaed?style=flat-square" alt="RAG"/> <img src="https://img.shields.io/badge/embeddings-e8eaed?style=flat-square" alt="embeddings"/> <img src="https://img.shields.io/badge/AI%20agents%20·%20OpenBot-e8eaed?style=flat-square" alt="AI agents · OpenBot"/> <img src="https://img.shields.io/badge/Claude%20API-e8eaed?style=flat-square&logo=claude&logoColor=111214" alt="Claude API"/> <img src="https://img.shields.io/badge/Claude%20Code-e8eaed?style=flat-square&logo=claude&logoColor=111214" alt="Claude Code"/></td></tr>
+</table>
