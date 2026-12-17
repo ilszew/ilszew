@@ -10,16 +10,16 @@
 
 <p align="center"><b>Hardware & software developer.</b> I build systems from firmware and custom electronics to cloud apps and AI.</p>
 
-```ts
-const kornel = {
-  now:       ["Leworx — B2B: full stack, embedded & AI for clients", "Tendo — co-founder & technical lead"],
-  before:    "Nokia — embedded C++, radio network software on embedded Linux",
-  education: "Wrocław Tech · B.Eng. automation & control (01.2027) → M.Sc.",
-  teaching:  "~20 students · korepetycjeinformatyka.edu.pl",
-  offline:   ["road cycling 🚴", "Ślęża trails 🏔️"],
-  openTo:    "B2B engineering, embedded & AI product delivery",
-};
-```
+<div align="center">
+
+| | | |
+|:--|:--|:--|
+| `03.2026 →` | **[Tendo](https://github.com/WattPulse)** | Co-founder & Technical Lead · tendon stimulation band + iOS app |
+| `09.2025 →` | **Leworx** | B2B · full stack, embedded & AI for clients |
+| `08.2024 – 07.2025` | **Nokia** | Embedded Software Engineer · C++, embedded Linux |
+| `→ 01.2027` | **Wrocław Tech** | B.Eng. automation & control → M.Sc. |
+
+</div>
 
 ## 🛠️ Stack
 
